@@ -120,4 +120,5 @@ class Controller:
     def quit(self):
         tmp = input("\n¿Salir del programa? (y/N): ")
         if tmp == 'y' or tmp == 'Y':
+            Terminal.mostrar_cursor()
             sys.exit()
