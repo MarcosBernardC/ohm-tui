@@ -1,4 +1,4 @@
-from readchar import readkey
+from readchar import readkey, key
 import sys
 from dataclasses import dataclass, field
 from decimal import Decimal, InvalidOperation
@@ -17,7 +17,18 @@ class Controller:
         
     
     def exec_kb(self):
-        value = self.kb_val
+        value = self.kb_val 
+    
+        # Traductor de teclas direccionales
+        if value in [key.DOWN or 'j']:
+            value = 'j'
+        elif value in [key.UP or 'k']:
+            value = 'k' 
+        elif value in [key.LEFT or 'h']:
+            value = 'h'
+        elif value in [key.RIGHT or 'l']:
+            value = 'l'
+
         menu = self.menu_stack[-1]
         dispatch = {
                 'j': menu.cursor.mover_abajo,
