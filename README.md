@@ -1,6 +1,42 @@
 # OHM-TUI v1.0 🔋⚡
 
 Demo video: https://www.youtube.com
+
+## INSTALACIÓN
+
+### Requisitos
+
+- Python 3.10 o superior.
+- Git.
+- pip y venv.
+
+### Clonar el repositorio
+
+```bash
+git clone https://github.com/MarcosBernardC/ohm-tui.git
+cd ohm-tui
+```
+
+### Crear entorno virtual
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+```
+
+### Instalar dependencias
+
+```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### Ejecutar
+
+```bash
+python project.py
+```
+
 ## DESCRIPCIÓN
 OHM-TUI es una calculadora implementada en una interfaz de usuario basada en texto (de sus siglas en inglés TUI: Text User Interface), que permite editar y calcular de manera interactiva las fórmulas referentes a las leyes de Ohm. 
 
