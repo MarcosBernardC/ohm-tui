@@ -20,13 +20,13 @@ class Controller:
         value = self.kb_val 
     
         # Traductor de teclas direccionales
-        if value in [key.DOWN or 'j']:
+        if value in [key.DOWN, 'j']:
             value = 'j'
-        elif value in [key.UP or 'k']:
+        elif value in [key.UP, 'k']:
             value = 'k' 
-        elif value in [key.LEFT or 'h']:
+        elif value in [key.LEFT, 'h']:
             value = 'h'
-        elif value in [key.RIGHT or 'l']:
+        elif value in [key.RIGHT, 'l']:
             value = 'l'
 
         menu = self.menu_stack[-1]
