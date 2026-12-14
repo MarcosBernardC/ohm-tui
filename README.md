@@ -2,45 +2,23 @@
 
 Demo video: https://www.youtube.com
 
-## INSTALACIÓN
-
-### Requisitos
-
-- Python 3.10 o superior.
-- Git.
-- pip y venv.
-
-### Clonar el repositorio
-
-```bash
-git clone https://github.com/MarcosBernardC/ohm-tui.git
-cd ohm-tui
-```
-
-### Crear entorno virtual
-
-```bash
-python -m venv .venv
-source .venv/bin/activate
-```
-
-### Instalar dependencias
-
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-### Ejecutar
-
-```bash
-python project.py
-```
-
 ## DESCRIPCIÓN
 OHM-TUI es una calculadora implementada en una interfaz de usuario basada en texto (de sus siglas en inglés TUI: Text User Interface), que permite editar y calcular de manera interactiva las fórmulas referentes a las leyes de Ohm. 
 
 Su arquitectura está implementada directamente sobre la terminal, esto es, que no depende de frameworks como Rich o Textual, sino que consta de una arquitectura MVC dedicada. El objetivo inicial fue implementar una TUI eficiente, lo que conllevó a aprender patrones de diseño y clases desacopladas (diseño modula
+
+```bash
+===========================================
+           OHM-TUI v1.0
+===========================================
+> 1. Calcular Voltaje (V = I × R)
+2. Calcular Corriente (I = V / R)
+3. Calcular Resistencia (R = V / I)
+4. Info
+5. Ayuda
+===========================================
+subir/bajar [k/j] . Entrar [l] . Salir [q]
+```
 
 ## COMPONENTES DEL PROYECTO
 ### PATRÓN MVC
@@ -584,3 +562,38 @@ test_project.py::test_normalizar_parametro[secuencia_entrada35-resistencia-valor
 - README.md: archivo de información del proyecto implementado, detalla cada módulo y su funcionamiento, muestra diagramas UML y código de testing.
 - requirements.txt: contiene una sola librería (readchar), la cual es necesaria para leer entradas sin un salto de línea adicional.
 - test_project.py: archivo de pruebas, para el cual se utilizó parametrize, lo que permitió implementar el testing secuencias de entrada de una manera iterativa. Además, se utilizaron wrappers de funcionalidad, que imitan el comportamiento de la arquitectura interna, utilizando como objeto principal la clase Controller, el cual es el núcleo del sistema.
+
+## INSTALACIÓN
+
+### Requisitos
+
+- Python 3.10 o superior.
+- Git.
+- pip y venv.
+
+### Clonar el repositorio
+
+```bash
+git clone https://github.com/MarcosBernardC/ohm-tui.git
+cd ohm-tui
+```
+
+### Crear entorno virtual
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+```
+
+### Instalar dependencias
+
+```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### Ejecutar
+
+```bash
+python project.py
+```
