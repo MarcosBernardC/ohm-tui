@@ -1,6 +1,6 @@
 # OHM-TUI v1.0 🔋⚡
 
-Demo video: https://www.youtube.com
+Demo video: https://youtu.be/iw76NZwo0Gs
 
 ## DESCRIPCIÓN
 OHM-TUI es una calculadora implementada en una interfaz de usuario basada en texto (de sus siglas en inglés TUI: Text User Interface), que permite editar y calcular de manera interactiva las fórmulas referentes a las leyes de Ohm. 
